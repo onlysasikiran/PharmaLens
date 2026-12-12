@@ -33,7 +33,7 @@ The pipeline uses seed 42, retains the first response per company and logs corre
 | File | Use |
 | --- | --- |
 | [Client brief](research/client_brief.md) and [sources](research/sources.md) | Research scope and questionnaire rationale |
-| [Questionnaire](survey/questionnaire.txt) and [Qualtrics setup](survey/qualtrics_setup.md) | 15 questions across five blocks, ready to import |
+| [Published Qualtrics demo](https://qualtricsxmrr542b6dc.qualtrics.com/jfe/form/SV_7aCywkBxfihxqGq) and [setup](survey/qualtrics_setup.md) | 15 questions across five study blocks |
 | [Benchmark analysis](excel/Benchmark_Analysis.xlsm) | Nine Excel tabs, scorecard, PivotTable and **Format Report** button |
 | [Power BI project](powerbi/Benchmark_Dashboard.pbip) and [setup](powerbi/README.md) | Four report pages backed by PostgreSQL DirectQuery |
 | [Executive presentation](powerpoint/Final_Report.pptx) | Eight editable slides with findings, evidence and next steps |
@@ -61,4 +61,6 @@ PharmaLens/
 
 ## Verification
 
-Excel's saved formulas reconcile with Python across 32 benchmark rows and 104 crosstab rows. PostgreSQL 16 was loaded twice and checked with the restricted report role. Live Excel refresh and VBA execution require desktop Excel. Power BI Desktop is required to test live DirectQuery and save the project as `.pbix`. Qualtrics fielding and a timed manual baseline are pending.
+Excel's saved formulas reconcile with Python across 32 benchmark rows and 104 crosstab rows. PostgreSQL 16 was loaded twice and checked with the restricted report role. The Qualtrics CSV export contained one complete and one partial preview response.
+
+Live Excel refresh and VBA execution, live Power BI DirectQuery and `.pbix` export, and the manual timing baseline are pending.
