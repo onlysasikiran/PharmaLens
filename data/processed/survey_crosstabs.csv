@@ -1,0 +1,105 @@
+cohort,field,category,peer_n,peer_count,peer_share
+All peers,market,North America,28,10,0.357142857
+All peers,market,Europe,28,8,0.285714286
+All peers,market,Asia-Pacific,28,3,0.107142857
+All peers,market,Other,28,7,0.25
+All peers,use_case,Reporting,29,1,0.0344827586
+All peers,use_case,Forecasting,29,6,0.206896552
+All peers,use_case,Field analytics,29,9,0.310344828
+All peers,use_case,Insights synthesis,29,7,0.24137931
+All peers,use_case,Other,29,6,0.206896552
+All peers,use_case,None,29,0,0
+All peers,approval_owner,Commercial analytics,29,5,0.172413793
+All peers,approval_owner,Central AI or IT,29,9,0.310344828
+All peers,approval_owner,Risk or compliance,29,8,0.275862069
+All peers,approval_owner,Joint committee,29,5,0.172413793
+All peers,approval_owner,No owner,29,2,0.0689655172
+All peers,monitoring,Monthly or more,29,11,0.379310345
+All peers,monitoring,Quarterly,29,8,0.275862069
+All peers,monitoring,Less than quarterly,29,8,0.275862069
+All peers,monitoring,No set schedule,29,2,0.0689655172
+All peers,barrier,Skills,29,8,0.275862069
+All peers,barrier,Governance,29,4,0.137931034
+All peers,barrier,Data quality,29,3,0.103448276
+All peers,barrier,Budget,29,1,0.0344827586
+All peers,barrier,Tool integration,29,4,0.137931034
+All peers,barrier,Other,29,6,0.206896552
+All peers,barrier,None,29,3,0.103448276
+Small,market,North America,10,5,0.5
+Small,market,Europe,10,2,0.2
+Small,market,Asia-Pacific,10,2,0.2
+Small,market,Other,10,1,0.1
+Small,use_case,Reporting,10,0,0
+Small,use_case,Forecasting,10,5,0.5
+Small,use_case,Field analytics,10,3,0.3
+Small,use_case,Insights synthesis,10,1,0.1
+Small,use_case,Other,10,1,0.1
+Small,use_case,None,10,0,0
+Small,approval_owner,Commercial analytics,10,2,0.2
+Small,approval_owner,Central AI or IT,10,4,0.4
+Small,approval_owner,Risk or compliance,10,3,0.3
+Small,approval_owner,Joint committee,10,0,0
+Small,approval_owner,No owner,10,1,0.1
+Small,monitoring,Monthly or more,10,3,0.3
+Small,monitoring,Quarterly,10,2,0.2
+Small,monitoring,Less than quarterly,10,4,0.4
+Small,monitoring,No set schedule,10,1,0.1
+Small,barrier,Skills,10,3,0.3
+Small,barrier,Governance,10,1,0.1
+Small,barrier,Data quality,10,0,0
+Small,barrier,Budget,10,1,0.1
+Small,barrier,Tool integration,10,2,0.2
+Small,barrier,Other,10,3,0.3
+Small,barrier,None,10,0,0
+Mid-sized,market,North America,8,2,0.25
+Mid-sized,market,Europe,8,5,0.625
+Mid-sized,market,Asia-Pacific,8,1,0.125
+Mid-sized,market,Other,8,0,0
+Mid-sized,use_case,Reporting,9,1,0.111111111
+Mid-sized,use_case,Forecasting,9,1,0.111111111
+Mid-sized,use_case,Field analytics,9,0,0
+Mid-sized,use_case,Insights synthesis,9,4,0.444444444
+Mid-sized,use_case,Other,9,3,0.333333333
+Mid-sized,use_case,None,9,0,0
+Mid-sized,approval_owner,Commercial analytics,9,0,0
+Mid-sized,approval_owner,Central AI or IT,9,2,0.222222222
+Mid-sized,approval_owner,Risk or compliance,9,3,0.333333333
+Mid-sized,approval_owner,Joint committee,9,3,0.333333333
+Mid-sized,approval_owner,No owner,9,1,0.111111111
+Mid-sized,monitoring,Monthly or more,9,4,0.444444444
+Mid-sized,monitoring,Quarterly,9,3,0.333333333
+Mid-sized,monitoring,Less than quarterly,9,1,0.111111111
+Mid-sized,monitoring,No set schedule,9,1,0.111111111
+Mid-sized,barrier,Skills,9,3,0.333333333
+Mid-sized,barrier,Governance,9,2,0.222222222
+Mid-sized,barrier,Data quality,9,1,0.111111111
+Mid-sized,barrier,Budget,9,0,0
+Mid-sized,barrier,Tool integration,9,0,0
+Mid-sized,barrier,Other,9,2,0.222222222
+Mid-sized,barrier,None,9,1,0.111111111
+Large,market,North America,10,3,0.3
+Large,market,Europe,10,1,0.1
+Large,market,Asia-Pacific,10,0,0
+Large,market,Other,10,6,0.6
+Large,use_case,Reporting,10,0,0
+Large,use_case,Forecasting,10,0,0
+Large,use_case,Field analytics,10,6,0.6
+Large,use_case,Insights synthesis,10,2,0.2
+Large,use_case,Other,10,2,0.2
+Large,use_case,None,10,0,0
+Large,approval_owner,Commercial analytics,10,3,0.3
+Large,approval_owner,Central AI or IT,10,3,0.3
+Large,approval_owner,Risk or compliance,10,2,0.2
+Large,approval_owner,Joint committee,10,2,0.2
+Large,approval_owner,No owner,10,0,0
+Large,monitoring,Monthly or more,10,4,0.4
+Large,monitoring,Quarterly,10,3,0.3
+Large,monitoring,Less than quarterly,10,3,0.3
+Large,monitoring,No set schedule,10,0,0
+Large,barrier,Skills,10,2,0.2
+Large,barrier,Governance,10,1,0.1
+Large,barrier,Data quality,10,2,0.2
+Large,barrier,Budget,10,0,0
+Large,barrier,Tool integration,10,2,0.2
+Large,barrier,Other,10,1,0.1
+Large,barrier,None,10,2,0.2

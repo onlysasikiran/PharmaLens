@@ -1,0 +1,16 @@
+question,field,dimension,accepted_values,objective,analysis
+Q01,segment,Company profile,Small / Mid-sized / Large,Define comparable company cohorts,Counts by size
+Q02,team_size,Company profile,Whole number at least 1,Describe team capacity,Median and range
+Q03,market,Company profile,North America / Europe / Asia-Pacific / Other,Describe market mix,Peer shares by cohort
+Q04,adoption_pct,AI adoption,0–100 percent,Measure workflow adoption,Peer quartiles and Company X gap
+Q05,use_case,AI adoption,Reporting / Forecasting / Field analytics / Insights synthesis / Other / None,Identify the most used application,Peer shares by cohort
+Q06,implementation_score,AI adoption,1–5 anchored stages,Measure current deployment stage,Peer quartiles and Company X gap
+Q07,training_pct,Workforce readiness,0–100 percent,Measure one-year training coverage,Peer quartiles and Company X gap
+Q08,skills_score,Workforce readiness,1–5 anchored bands,Assess independent use skills,Peer quartiles and Company X gap
+Q09,support_score,Workforce readiness,1–5 anchored stages,Assess support available to staff,Peer quartiles and Company X gap
+Q10,governance_score,Governance,1–5 anchored stages,Measure approval and review maturity,Peer quartiles and Company X gap
+Q11,approval_owner,Governance,Commercial analytics / Central AI or IT / Risk or compliance / Joint committee / No owner,Identify approval responsibility,Peer shares by cohort
+Q12,monitoring,Governance,Monthly or more / Quarterly / Less than quarterly / No set schedule,Assess review cadence,Peer shares by cohort
+Q13,automation_pct,Operational efficiency,0–100 percent,Measure report preparation automation,Peer quartiles and Company X gap
+Q14,time_saved_pct,Operational efficiency,0–100 percent or blank,Measure estimated time saved including verification,Descriptive peer comparison
+Q15,barrier,Operational efficiency,Skills / Governance / Data quality / Budget / Tool integration / Other / None,Identify the largest barrier,Peer shares by cohort

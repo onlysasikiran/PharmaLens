@@ -1,0 +1,145 @@
+[[AdvancedFormat]]
+
+[[Block:Company profile]]
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q01]]
+How many employees did your company have worldwide at the end of its last fiscal year?
+[[Choices]]
+Small (fewer than 1,000)
+Mid-sized (1,000 to 9,999)
+Large (10,000 or more)
+
+[[Question:TE:SingleLine]]
+[[ID:Q02]]
+How many employees currently work on your commercial analytics team? Enter a whole number.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q03]]
+Which region accounts for the largest share of your team's commercial analytics work?
+[[Choices]]
+North America
+Europe
+Asia-Pacific
+Other
+
+[[Block:AI adoption]]
+[[Question:TE:SingleLine]]
+[[ID:Q04]]
+What percentage of your team's commercial analytics workflows used approved generative AI (GenAI) in the past 90 days? Enter your best estimate from 0 to 100.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q05]]
+Which commercial analytics use case did your team use GenAI for most often in the past 90 days?
+[[Choices]]
+Reporting
+Forecasting
+Field analytics
+Insights synthesis
+Other
+None
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q06]]
+Which stage best describes approved GenAI implementation in your commercial analytics team today?
+[[AdvancedChoices]]
+[[Choice:1]]
+No implementation
+[[Choice:2]]
+Use cases being evaluated
+[[Choice:3]]
+Pilot running
+[[Choice:4]]
+In regular use on some workflows
+[[Choice:5]]
+In regular use team-wide
+
+[[Block:Workforce readiness]]
+[[Question:TE:SingleLine]]
+[[ID:Q07]]
+What percentage of your current commercial analytics team completed formal AI training in the past 12 months? Enter your best estimate from 0 to 100.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q08]]
+What share of your team could independently complete a routine task with an approved GenAI tool today? Round your estimate to the nearest whole percent.
+[[AdvancedChoices]]
+[[Choice:1]]
+0%
+[[Choice:2]]
+1% to 24%
+[[Choice:3]]
+25% to 49%
+[[Choice:4]]
+50% to 74%
+[[Choice:5]]
+75% to 100%
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q09]]
+What level of support is available to employees using approved GenAI tools?
+[[AdvancedChoices]]
+[[Choice:1]]
+No support
+[[Choice:2]]
+Informal help from colleagues
+[[Choice:3]]
+Written guidance
+[[Choice:4]]
+Written guidance and a named support contact
+[[Choice:5]]
+Written guidance and scheduled support from a named team
+
+[[Block:Governance]]
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q10]]
+Which stage best describes governance for GenAI in your commercial analytics team?
+[[AdvancedChoices]]
+[[Choice:1]]
+No formal process
+[[Choice:2]]
+Draft process
+[[Choice:3]]
+Documented process applied to some use cases
+[[Choice:4]]
+Documented approval applied to all deployed use cases
+[[Choice:5]]
+Documented approval and recurring review for all deployed use cases
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q11]]
+Who holds final responsibility for approving commercial analytics GenAI use cases?
+[[Choices]]
+Commercial analytics
+Central AI or IT
+Risk or compliance
+Joint committee
+No owner
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q12]]
+How frequently are deployed GenAI use cases reviewed for quality or policy compliance?
+[[Choices]]
+Monthly or more
+Quarterly
+Less than quarterly
+No set schedule
+
+[[Block:Operational efficiency]]
+[[Question:TE:SingleLine]]
+[[ID:Q13]]
+What percentage of recurring commercial analytics reports had automated data preparation in the past 90 days? Include any automation technology. Enter an estimate from 0 to 100.
+
+[[Question:TE:SingleLine]]
+[[ID:Q14]]
+For your most common GenAI workflow, what percentage of staff time was saved compared with the earlier process? Include review and corrections. Enter your best estimate from 0 to 100. Leave blank if you have no baseline or time increased.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q15]]
+What is the largest barrier to wider use of approved GenAI in your team today?
+[[Choices]]
+Skills
+Governance
+Data quality
+Budget
+Tool integration
+Other
+None

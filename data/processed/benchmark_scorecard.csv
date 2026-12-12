@@ -1,0 +1,33 @@
+cohort,metric,question,label,unit,company_x,peer_n,peer_q1,peer_median,peer_q3,percentile_rank,gap,absolute_gap,gap_unit,status
+All peers,adoption_pct,Q04,GenAI workflow adoption,%,65,29,49,58,66,0.732142857,7,7,pp,Available
+All peers,implementation_score,Q06,Implementation maturity,score,4,29,3,3,3,0.821428571,1,1,points,Available
+All peers,training_pct,Q07,Employee training coverage,%,25,28,49,54.5,61.75,0,-29.5,29.5,pp,Available
+All peers,skills_score,Q08,Employee skills,score,2,29,3,4,4,0,-2,2,points,Available
+All peers,support_score,Q09,Employee support,score,2,29,3,4,4,0,-2,2,points,Available
+All peers,governance_score,Q10,Governance maturity,score,2,28,3,3,4.25,0,-1,1,points,Available
+All peers,automation_pct,Q13,Reporting automation,%,45,28,51.75,60.5,70.5,0,-15.5,15.5,pp,Available
+All peers,time_saved_pct,Q14,Reported time savings,%,12,29,13,18,20,0.142857142,-6,6,pp,Available
+Small,adoption_pct,Q04,GenAI workflow adoption,%,65,10,50,54.5,59.25,1,10.5,10.5,pp,Available
+Small,implementation_score,Q06,Implementation maturity,score,4,10,2.25,3,3,1,1,1,points,Available
+Small,training_pct,Q07,Employee training coverage,%,25,10,42,50,53.75,0,-25,25,pp,Available
+Small,skills_score,Q08,Employee skills,score,2,10,3,4,4,0,-2,2,points,Available
+Small,support_score,Q09,Employee support,score,2,10,3,3,3.75,0,-1,1,points,Available
+Small,governance_score,Q10,Governance maturity,score,2,10,3,3,3,0,-1,1,points,Available
+Small,automation_pct,Q13,Reporting automation,%,45,10,48.75,55.5,60,0,-10.5,10.5,pp,Available
+Small,time_saved_pct,Q14,Reported time savings,%,12,10,9.5,14.5,18.25,0.37037037,-2.5,2.5,pp,Available
+Mid-sized,adoption_pct,Q04,GenAI workflow adoption,%,65,9,48,57,68,0.7125,8,8,pp,Available
+Mid-sized,implementation_score,Q06,Implementation maturity,score,4,9,3,3,3,0.875,1,1,points,Available
+Mid-sized,training_pct,Q07,Employee training coverage,%,25,8,50.5,54,58,0,-29,29,pp,Available
+Mid-sized,skills_score,Q08,Employee skills,score,2,9,3,4,5,0,-2,2,points,Available
+Mid-sized,support_score,Q09,Employee support,score,2,9,3,4,4,0,-2,2,points,Available
+Mid-sized,governance_score,Q10,Governance maturity,score,2,9,3,3,3,0,-1,1,points,Available
+Mid-sized,automation_pct,Q13,Reporting automation,%,45,9,60,63,77,0,-18,18,pp,Available
+Mid-sized,time_saved_pct,Q14,Reported time savings,%,12,9,13,16,22,0,-4,4,pp,Available
+Large,adoption_pct,Q04,GenAI workflow adoption,%,65,10,60.25,64,71.25,0.527777777,1,1,pp,Available
+Large,implementation_score,Q06,Implementation maturity,score,4,10,3,3,3.75,0.777777777,1,1,points,Available
+Large,training_pct,Q07,Employee training coverage,%,25,10,59.5,65,66,0,-40,40,pp,Available
+Large,skills_score,Q08,Employee skills,score,2,10,4,4,4,0,-2,2,points,Available
+Large,support_score,Q09,Employee support,score,2,10,4,4,4.75,0,-2,2,points,Available
+Large,governance_score,Q10,Governance maturity,score,2,9,5,5,5,0,-3,3,points,Available
+Large,automation_pct,Q13,Reporting automation,%,45,9,52,70,72,0,-25,25,pp,Available
+Large,time_saved_pct,Q14,Reported time savings,%,12,10,18,19,20,0,-7,7,pp,Available

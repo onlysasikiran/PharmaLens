@@ -1,0 +1,332 @@
+{
+  "name": "PharmaLens",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultMode": "directQuery",
+    "sourceQueryCulture": "en-US",
+    "expressions": [
+      {
+        "name": "Server",
+        "kind": "m",
+        "expression": "\"localhost:5432\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      },
+      {
+        "name": "Database",
+        "kind": "m",
+        "expression": "\"pharmalens\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "Scorecard",
+        "columns": [
+          {
+            "name": "cohort",
+            "dataType": "string",
+            "sourceColumn": "cohort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "metric",
+            "dataType": "string",
+            "sourceColumn": "metric",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "question",
+            "dataType": "string",
+            "sourceColumn": "question",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "label",
+            "dataType": "string",
+            "sourceColumn": "label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit",
+            "dataType": "string",
+            "sourceColumn": "unit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gap_unit",
+            "dataType": "string",
+            "sourceColumn": "gap_unit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "company_x",
+            "dataType": "double",
+            "sourceColumn": "company_x",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_n",
+            "dataType": "int64",
+            "sourceColumn": "peer_n",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_q1",
+            "dataType": "double",
+            "sourceColumn": "peer_q1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_median",
+            "dataType": "double",
+            "sourceColumn": "peer_median",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_q3",
+            "dataType": "double",
+            "sourceColumn": "peer_q3",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "percentile_rank",
+            "dataType": "double",
+            "sourceColumn": "percentile_rank",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gap",
+            "dataType": "double",
+            "sourceColumn": "gap",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Company X",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[company_x] ), Scorecard[cohort] = SelectedCohort )"
+          },
+          {
+            "name": "Peer median",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[peer_median] ), Scorecard[cohort] = SelectedCohort )"
+          },
+          {
+            "name": "Valid peers",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[peer_n] ), Scorecard[cohort] = SelectedCohort )",
+            "formatString": "0"
+          },
+          {
+            "name": "Status",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( SELECTEDVALUE ( Scorecard[status] ), Scorecard[cohort] = SelectedCohort )"
+          },
+          {
+            "name": "Company X (%)",
+            "expression": "DIVIDE ( CALCULATE ( [Company X], Scorecard[unit] = \"%\" ), 100 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Peer median (%)",
+            "expression": "DIVIDE ( CALCULATE ( [Peer median], Scorecard[unit] = \"%\" ), 100 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Company X (1–5)",
+            "expression": "CALCULATE ( [Company X], Scorecard[unit] = \"score\" )",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Peer median (1–5)",
+            "expression": "CALCULATE ( [Peer median], Scorecard[unit] = \"score\" )",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Adoption",
+            "expression": "CALCULATE ( [Company X (%)], Scorecard[metric] = \"adoption_pct\" )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Training",
+            "expression": "CALCULATE ( [Company X (%)], Scorecard[metric] = \"training_pct\" )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Training peer median",
+            "expression": "CALCULATE ( [Peer median (%)], Scorecard[metric] = \"training_pct\" )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Governance",
+            "expression": "CALCULATE ( [Company X (1–5)], Scorecard[metric] = \"governance_score\" )",
+            "formatString": "0\"/5\""
+          },
+          {
+            "name": "Company X value",
+            "expression": "VAR Result = VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[company_x] ), Scorecard[cohort] = SelectedCohort )\nVAR Percent = SELECTEDVALUE ( Scorecard[unit] ) = \"%\"\nRETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, \"0.0#\" ) & IF ( Percent, \"%\", \"/5\" ) )"
+          },
+          {
+            "name": "Peer Q1",
+            "expression": "VAR Result = VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[peer_q1] ), Scorecard[cohort] = SelectedCohort )\nVAR Percent = SELECTEDVALUE ( Scorecard[unit] ) = \"%\"\nRETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, \"0.0#\" ) & IF ( Percent, \"%\", \"/5\" ) )"
+          },
+          {
+            "name": "Peer median value",
+            "expression": "VAR Result = VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[peer_median] ), Scorecard[cohort] = SelectedCohort )\nVAR Percent = SELECTEDVALUE ( Scorecard[unit] ) = \"%\"\nRETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, \"0.0#\" ) & IF ( Percent, \"%\", \"/5\" ) )"
+          },
+          {
+            "name": "Peer Q3",
+            "expression": "VAR Result = VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[peer_q3] ), Scorecard[cohort] = SelectedCohort )\nVAR Percent = SELECTEDVALUE ( Scorecard[unit] ) = \"%\"\nRETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, \"0.0#\" ) & IF ( Percent, \"%\", \"/5\" ) )"
+          },
+          {
+            "name": "Gap",
+            "expression": "VAR Result = VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[gap] ), Scorecard[cohort] = SelectedCohort )\nVAR GapUnit = SELECTEDVALUE ( Scorecard[gap_unit] )\nRETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, \"+0.0#;-0.0#;0\" ) & \" \" & GapUnit )"
+          },
+          {
+            "name": "Percentile",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Scorecard[percentile_rank] ), Scorecard[cohort] = SelectedCohort )",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Scorecard",
+            "mode": "directQuery",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(Server, Database, [CreateNavigationProperties=false]),",
+                "    Data = Source{[Schema=\"pharmalens\", Item=\"benchmark_scorecard\"]}[Data]",
+                "in",
+                "    Data"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cohorts",
+        "columns": [
+          {
+            "name": "cohort",
+            "dataType": "string",
+            "sourceColumn": "cohort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_companies",
+            "dataType": "int64",
+            "sourceColumn": "peer_companies",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Peer companies",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Cohorts[peer_companies] ), Cohorts[cohort] = SelectedCohort )",
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cohorts",
+            "mode": "directQuery",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(Server, Database, [CreateNavigationProperties=false]),",
+                "    Data = Source{[Schema=\"pharmalens\", Item=\"cohort_coverage\"]}[Data]",
+                "in",
+                "    Data"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Crosstabs",
+        "columns": [
+          {
+            "name": "cohort",
+            "dataType": "string",
+            "sourceColumn": "cohort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "field",
+            "dataType": "string",
+            "sourceColumn": "field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_share",
+            "dataType": "double",
+            "sourceColumn": "peer_share",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "peer_n",
+            "dataType": "int64",
+            "sourceColumn": "peer_n",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Use case share",
+            "expression": "VAR SelectedCohort = SELECTEDVALUE ( Cohorts[cohort], \"All peers\" )\nRETURN CALCULATE ( MAX ( Crosstabs[peer_share] ), Crosstabs[cohort] = SelectedCohort, Crosstabs[field] = \"use_case\" )",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Crosstabs",
+            "mode": "directQuery",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(Server, Database, [CreateNavigationProperties=false]),",
+                "    Data = Source{[Schema=\"pharmalens\", Item=\"survey_crosstabs\"]}[Data]",
+                "in",
+                "    Data"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Server\", \"Database\", \"Scorecard\", \"Cohorts\", \"Crosstabs\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+response_id,company_id,field,raw_value,clean_value,action,reason
+R004,P004,segment, small ,Small,normalized,Standardized representation
+R008,P008,adoption_pct,57%,57.0,normalized,Standardized representation
+R015,P015,market,,,missing,No response
+R017,P017,training_pct,,,missing,No response
+R021,P021,automation_pct,130,,invalid,Expected 0–100
+R023,P023,governance_score,9,,invalid,Expected 1–5
+R028,P028,use_case, field ANALYTICS ,Field analytics,normalized,Standardized representation
+R031,P005,company_id,P005,,excluded,Duplicate company ID; first response retained
+R032,P019,company_id,P019,,excluded,Duplicate company ID; first response retained

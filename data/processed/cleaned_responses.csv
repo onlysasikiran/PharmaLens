@@ -1,0 +1,31 @@
+company_id,segment,team_size,market,adoption_pct,use_case,implementation_score,training_pct,skills_score,support_score,governance_score,approval_owner,monitoring,automation_pct,time_saved_pct,barrier
+P001,Small,9,Asia-Pacific,48,Forecasting,2,51,4,3,3,Commercial analytics,Quarterly,48,19,Skills
+P002,Small,19,Europe,60,Field analytics,3,56,3,4,4,Commercial analytics,Monthly or more,61,14,Tool integration
+P003,Small,24,North America,61,Forecasting,3,60,4,4,3,Central AI or IT,Less than quarterly,60,15,Other
+P004,Small,18,North America,55,Insights synthesis,2,40,3,4,4,Central AI or IT,Monthly or more,51,19,Other
+P005,Small,27,Europe,53,Forecasting,3,41,3,3,3,Risk or compliance,Less than quarterly,62,8,Other
+P006,Small,8,North America,49,Forecasting,2,45,4,2,2,No owner,No set schedule,53,16,Skills
+P007,Small,21,North America,64,Forecasting,4,54,4,3,3,Central AI or IT,Monthly or more,58,21,Governance
+P008,Small,19,Other,57,Other,3,49,4,3,3,Risk or compliance,Quarterly,60,11,Skills
+P009,Small,28,North America,54,Field analytics,3,53,4,3,3,Risk or compliance,Less than quarterly,46,9,Tool integration
+P010,Small,18,Asia-Pacific,39,Field analytics,3,35,3,3,3,Central AI or IT,Less than quarterly,47,8,Budget
+CX,Mid-sized,42,Asia-Pacific,65,Reporting,4,25,2,2,2,No owner,No set schedule,45,12,Skills
+P012,Mid-sized,42,North America,72,Insights synthesis,4,55,5,4,3,Central AI or IT,Quarterly,80,14,Governance
+P013,Mid-sized,34,Europe,48,Insights synthesis,2,49,3,3,3,Risk or compliance,Quarterly,60,25,Other
+P014,Mid-sized,38,Europe,79,Other,4,84,5,5,3,Central AI or IT,Monthly or more,82,22,Skills
+P015,Mid-sized,44,,49,Reporting,3,53,5,4,2,No owner,No set schedule,62,12,Governance
+P016,Mid-sized,40,Europe,44,Forecasting,3,43,3,4,3,Joint committee,Quarterly,51,13,Data quality
+P017,Mid-sized,28,Europe,58,Other,3,,4,3,3,Joint committee,Monthly or more,63,23,None
+P018,Mid-sized,54,North America,57,Insights synthesis,3,57,3,3,4,Risk or compliance,Monthly or more,72,16,Skills
+P019,Mid-sized,28,Europe,68,Other,3,51,4,3,3,Joint committee,Less than quarterly,77,19,Skills
+P020,Mid-sized,56,Asia-Pacific,46,Insights synthesis,2,61,4,4,4,Risk or compliance,Monthly or more,53,12,Other
+P021,Large,42,Other,69,Field analytics,3,59,4,4,5,Central AI or IT,Monthly or more,,20,Tool integration
+P022,Large,33,Other,84,Insights synthesis,4,64,4,4,5,Joint committee,Quarterly,72,19,Skills
+P023,Large,84,Other,49,Insights synthesis,2,41,3,3,,Risk or compliance,Less than quarterly,45,25,None
+P024,Large,87,North America,47,Other,2,49,4,4,5,Commercial analytics,Monthly or more,52,18,Data quality
+P025,Large,54,North America,62,Field analytics,3,66,4,4,4,Commercial analytics,Quarterly,70,18,Tool integration
+P026,Large,75,Other,66,Field analytics,3,66,5,5,4,Commercial analytics,Less than quarterly,61,13,Data quality
+P027,Large,69,North America,72,Other,4,74,4,4,5,Joint committee,Quarterly,70,18,Other
+P028,Large,87,Other,60,Field analytics,3,61,4,4,5,Central AI or IT,Monthly or more,50,19,Skills
+P029,Large,72,Europe,61,Field analytics,3,79,5,5,5,Central AI or IT,Less than quarterly,75,23,None
+P030,Large,36,Other,79,Field analytics,4,66,4,5,5,Risk or compliance,Monthly or more,80,20,Governance

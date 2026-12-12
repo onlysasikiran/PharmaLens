@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "d9fd2dce3c2f5b8fa4f5",
+  "position": {
+    "x": 24,
+    "y": 620,
+    "z": 1241,
+    "width": 1232,
+    "height": 69,
+    "tabOrder": 1241
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": false,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Gaps are Company X minus peer median. Coverage gaps are percentage points. Maturity gaps are scale points. Benchmarks with fewer than five valid peers are suppressed.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#51637B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
