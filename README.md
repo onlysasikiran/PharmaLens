@@ -1,5 +1,11 @@
 # PharmaLens
 
+## Workflow demo
+
+https://github.com/user-attachments/assets/02aca674-e9a8-4601-abdc-3c46ff6d9cbe
+
+2:51 · Client questions → Qualtrics → Excel and PostgreSQL → Power BI → PowerPoint and follow-up.
+
 A synthetic GenAI adoption benchmark for pharmaceutical commercial analytics. Company X is compared with 29 fictional peers. Public research shaped the questionnaire. The analysis uses only simulated responses.
 
 ## Company X scorecard
@@ -35,7 +41,7 @@ The pipeline uses seed 42, retains the first response per company and logs corre
 | [Client brief](research/client_brief.md) and [sources](research/sources.md) | Research scope and questionnaire rationale |
 | [Published Qualtrics demo](https://qualtricsxmrr542b6dc.qualtrics.com/jfe/form/SV_7aCywkBxfihxqGq) and [setup](survey/qualtrics_setup.md) | 15 questions across five study blocks |
 | [Benchmark analysis](excel/Benchmark_Analysis.xlsm) | Nine Excel tabs, scorecard, PivotTable and **Format Report** button |
-| [Power BI project](powerbi/Benchmark_Dashboard.pbip) and [setup](powerbi/README.md) | Four report pages backed by PostgreSQL DirectQuery |
+| [Power BI project](powerbi/Benchmark_Dashboard.pbip) and [setup](powerbi/README.md) | Five report pages backed by PostgreSQL DirectQuery, including the Action Plan |
 | [Executive presentation](powerpoint/Final_Report.pptx) | Eight editable slides with findings, evidence and next steps |
 | [Project management](management/Project_Management.xlsx) and [timings](management/automation_timing.md) | Simulated reviews, actions and measured Python runtime |
 

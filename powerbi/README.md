@@ -1,6 +1,8 @@
 # Power BI
 
-The four pages cover executive KPIs, AI adoption, workforce and governance, and the peer scorecard. Each page has a peer-size slicer. Clearing it shows the all-peer benchmark where applicable.
+The report covers executive KPIs, AI adoption, workforce and governance, the peer scorecard, and an action plan. Use the peer-size slicer on the benchmark pages. The Action Plan uses the all-peer benchmark and pairs each priority gap with a pilot and a follow-up measure.
+
+The walkthrough shows a report preview using values checked against PostgreSQL.
 
 ## Load PostgreSQL
 
