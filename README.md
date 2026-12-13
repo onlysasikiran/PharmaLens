@@ -2,11 +2,11 @@
 
 ## Workflow demo
 
-https://github.com/user-attachments/assets/02aca674-e9a8-4601-abdc-3c46ff6d9cbe
+https://github.com/user-attachments/assets/1db93e2d-40e5-4ea8-b737-a0d244692e9d
 
 [Download the MP4](powerpoint/PharmaLens-Workflow.mp4?raw=true)
 
-2:51 · Client questions → Qualtrics → Excel and PostgreSQL → Power BI → PowerPoint and follow-up.
+2:51 · Narrated walkthrough · Client questions → Qualtrics → Excel and PostgreSQL → Power BI → PowerPoint and follow-up.
 
 A synthetic GenAI adoption benchmark for pharmaceutical commercial analytics. Company X is compared with 29 fictional peers. Public research shaped the questionnaire. The analysis uses only simulated responses.
 
